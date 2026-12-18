@@ -1,0 +1,8 @@
+{
+  "name": "LAST SECURITY",
+  "description": "Site-19 yeraltı tesisinde geçen taktiksel 3B SCP hayatta kalma ve çatışma oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
